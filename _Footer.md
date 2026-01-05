@@ -1,1 +1,1 @@
-Установка EN-OS: 
+Установка EN-OS: https://github.com/Endscape-Coding/EN-OS/wiki/Установка-EN‐OS
